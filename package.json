@@ -1,0 +1,19 @@
+{
+  "name": "two-worlds-one-story",
+  "version": "2.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js && node test/m2.js && node test/browser.js",
+    "test:m1": "node test/run.js",
+    "test:m2": "node test/m2.js",
+    "test:browser": "node test/browser.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
